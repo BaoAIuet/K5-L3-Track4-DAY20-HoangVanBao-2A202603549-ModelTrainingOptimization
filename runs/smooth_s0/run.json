@@ -1,0 +1,25 @@
+{
+  "args": {
+    "seed": 0,
+    "configuration": "smooth",
+    "device": "cpu",
+    "threads": 3,
+    "epochs": 24,
+    "batch": 48,
+    "imgsz": 40,
+    "optimizer": "AdamW",
+    "lr_initial": 0.003,
+    "lr_final": 0.003,
+    "weight_decay": 0.001,
+    "augmentation": "none",
+    "schedule": "constant",
+    "label_smoothing": 0.08
+  },
+  "n_parameters": 6268,
+  "training_seconds": 4.222177300000112,
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.4",
+  "pillow": "13.0.0",
+  "python": "3.12.16",
+  "system": "Windows"
+}

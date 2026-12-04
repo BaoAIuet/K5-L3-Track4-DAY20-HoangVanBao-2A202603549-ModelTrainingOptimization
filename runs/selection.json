@@ -1,0 +1,16 @@
+{
+  "split": "val",
+  "run": "rot90_s0",
+  "checkpoint_epoch": 21,
+  "strategy": "highest seed-0 val accuracy among three techniques; macro-F1 as tie breaker",
+  "paired_seeds": [
+    0,
+    1,
+    2
+  ],
+  "final_seed_rule": "fixed at seed 0",
+  "decision_rule": "argmax",
+  "weights_sha256": "2603f7af45ee6db72b7d474b0b0c56d8344bad687278a90a757a19ed36713f4c",
+  "validation_sha256": "63673ae950fc12456a2a469d34caa4db51803ff88f9c3aa3e04d5b11089c8be9",
+  "locked_at": "2026-12-04T12:10:27+07:00"
+}

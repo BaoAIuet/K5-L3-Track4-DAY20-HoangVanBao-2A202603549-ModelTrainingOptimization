@@ -47,6 +47,7 @@ def main():
     ap.add_argument("--metric", default="map50_95", help="key path inside eval_<split>.json, e.g. map50 or acc")
     ap.add_argument("--split", default="val", choices=["val"])
     ap.add_argument("--boot", type=int, default=10000)
+    ap.add_argument("--out-dir", type=Path, default=RUNS, help="directory for the comparison JSON")
     a = ap.parse_args()
 
     try:
@@ -90,7 +91,7 @@ def main():
     write_json({"metric": a.metric, "split": a.split, "seeds": seeds, "a": [A[s] for s in seeds],
                 "b": [B[s] for s in seeds], "diff": d.round(5).tolist(), "mean": round(float(d.mean()), 5),
                 "min_max": bounds if len(d) < 5 else None, "ci95": bounds if len(d) >= 5 else None,
-                "p_signflip": p, "verdict": verdict}, RUNS / name)
+                "p_signflip": p, "verdict": verdict}, a.out_dir / name)
 
 
 

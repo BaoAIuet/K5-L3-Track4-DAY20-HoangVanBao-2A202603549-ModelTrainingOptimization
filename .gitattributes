@@ -1,0 +1,2 @@
+# Preserve the exact validation bytes recorded by the final selection lock.
+runs/*/eval_val.json -text whitespace=cr-at-eol

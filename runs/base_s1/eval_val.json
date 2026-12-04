@@ -1,0 +1,366 @@
+{
+  "run": "base_s1",
+  "split": "val",
+  "acc": 0.7430555555555556,
+  "macro_f1": 0.6870951026616194,
+  "loss": 0.6120264530181885,
+  "correct": 107,
+  "n_slots": 144,
+  "labels": [
+    "empty",
+    "washer",
+    "nut",
+    "screw"
+  ],
+  "confusion": [
+    [
+      30,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      42,
+      1,
+      1
+    ],
+    [
+      0,
+      20,
+      4,
+      6
+    ],
+    [
+      0,
+      6,
+      2,
+      31
+    ]
+  ],
+  "f1_by_class": {
+    "empty": 0.9836065573770492,
+    "washer": 0.7433628318584071,
+    "nut": 0.21621621621621623,
+    "screw": 0.8051948051948052
+  },
+  "by_source": {
+    "navy-polymer": {
+      "correct": 37,
+      "n_slots": 48
+    },
+    "sand-foam": {
+      "correct": 31,
+      "n_slots": 48
+    },
+    "steel-jig": {
+      "correct": 39,
+      "n_slots": 48
+    }
+  },
+  "kits": {
+    "n_boards": 24,
+    "complete": 6,
+    "false_approval": 0,
+    "false_rejection": 6
+  },
+  "errors": [
+    {
+      "image": "val/navy-polymer/board-01.png",
+      "source": "navy-polymer",
+      "slot": 6,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.7451362013816833
+    },
+    {
+      "image": "val/navy-polymer/board-02.png",
+      "source": "navy-polymer",
+      "slot": 6,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.583163321018219
+    },
+    {
+      "image": "val/navy-polymer/board-03.png",
+      "source": "navy-polymer",
+      "slot": 1,
+      "true": "screw",
+      "pred": "nut",
+      "confidence": 0.4954034984111786
+    },
+    {
+      "image": "val/navy-polymer/board-03.png",
+      "source": "navy-polymer",
+      "slot": 5,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.7266064286231995
+    },
+    {
+      "image": "val/navy-polymer/board-03.png",
+      "source": "navy-polymer",
+      "slot": 6,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.8918213248252869
+    },
+    {
+      "image": "val/navy-polymer/board-04.png",
+      "source": "navy-polymer",
+      "slot": 3,
+      "true": "screw",
+      "pred": "washer",
+      "confidence": 0.3836202323436737
+    },
+    {
+      "image": "val/navy-polymer/board-04.png",
+      "source": "navy-polymer",
+      "slot": 4,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.7416925430297852
+    },
+    {
+      "image": "val/navy-polymer/board-04.png",
+      "source": "navy-polymer",
+      "slot": 6,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.6174784302711487
+    },
+    {
+      "image": "val/navy-polymer/board-06.png",
+      "source": "navy-polymer",
+      "slot": 1,
+      "true": "screw",
+      "pred": "nut",
+      "confidence": 0.3917697072029114
+    },
+    {
+      "image": "val/navy-polymer/board-06.png",
+      "source": "navy-polymer",
+      "slot": 6,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.7422337532043457
+    },
+    {
+      "image": "val/navy-polymer/board-07.png",
+      "source": "navy-polymer",
+      "slot": 6,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.736315131187439
+    },
+    {
+      "image": "val/sand-foam/board-01.png",
+      "source": "sand-foam",
+      "slot": 1,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.6017516255378723
+    },
+    {
+      "image": "val/sand-foam/board-01.png",
+      "source": "sand-foam",
+      "slot": 3,
+      "true": "washer",
+      "pred": "empty",
+      "confidence": 0.5288410782814026
+    },
+    {
+      "image": "val/sand-foam/board-02.png",
+      "source": "sand-foam",
+      "slot": 6,
+      "true": "nut",
+      "pred": "screw",
+      "confidence": 0.4423397183418274
+    },
+    {
+      "image": "val/sand-foam/board-03.png",
+      "source": "sand-foam",
+      "slot": 2,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.5319490432739258
+    },
+    {
+      "image": "val/sand-foam/board-03.png",
+      "source": "sand-foam",
+      "slot": 4,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.6158299446105957
+    },
+    {
+      "image": "val/sand-foam/board-03.png",
+      "source": "sand-foam",
+      "slot": 6,
+      "true": "screw",
+      "pred": "washer",
+      "confidence": 0.42961233854293823
+    },
+    {
+      "image": "val/sand-foam/board-04.png",
+      "source": "sand-foam",
+      "slot": 1,
+      "true": "nut",
+      "pred": "screw",
+      "confidence": 0.5833383798599243
+    },
+    {
+      "image": "val/sand-foam/board-04.png",
+      "source": "sand-foam",
+      "slot": 4,
+      "true": "screw",
+      "pred": "washer",
+      "confidence": 0.4708276391029358
+    },
+    {
+      "image": "val/sand-foam/board-04.png",
+      "source": "sand-foam",
+      "slot": 6,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.9572404026985168
+    },
+    {
+      "image": "val/sand-foam/board-06.png",
+      "source": "sand-foam",
+      "slot": 4,
+      "true": "screw",
+      "pred": "washer",
+      "confidence": 0.4651976525783539
+    },
+    {
+      "image": "val/sand-foam/board-06.png",
+      "source": "sand-foam",
+      "slot": 5,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.5854430794715881
+    },
+    {
+      "image": "val/sand-foam/board-06.png",
+      "source": "sand-foam",
+      "slot": 6,
+      "true": "screw",
+      "pred": "washer",
+      "confidence": 0.6148828268051147
+    },
+    {
+      "image": "val/sand-foam/board-07.png",
+      "source": "sand-foam",
+      "slot": 1,
+      "true": "screw",
+      "pred": "washer",
+      "confidence": 0.6090000867843628
+    },
+    {
+      "image": "val/sand-foam/board-07.png",
+      "source": "sand-foam",
+      "slot": 2,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.5639230012893677
+    },
+    {
+      "image": "val/sand-foam/board-07.png",
+      "source": "sand-foam",
+      "slot": 3,
+      "true": "nut",
+      "pred": "screw",
+      "confidence": 0.5147626399993896
+    },
+    {
+      "image": "val/sand-foam/board-07.png",
+      "source": "sand-foam",
+      "slot": 4,
+      "true": "washer",
+      "pred": "nut",
+      "confidence": 0.5008116960525513
+    },
+    {
+      "image": "val/sand-foam/board-08.png",
+      "source": "sand-foam",
+      "slot": 2,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.623896062374115
+    },
+    {
+      "image": "val/steel-jig/board-01.png",
+      "source": "steel-jig",
+      "slot": 3,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.785478949546814
+    },
+    {
+      "image": "val/steel-jig/board-03.png",
+      "source": "steel-jig",
+      "slot": 1,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.5156649351119995
+    },
+    {
+      "image": "val/steel-jig/board-03.png",
+      "source": "steel-jig",
+      "slot": 2,
+      "true": "nut",
+      "pred": "screw",
+      "confidence": 0.48521122336387634
+    },
+    {
+      "image": "val/steel-jig/board-04.png",
+      "source": "steel-jig",
+      "slot": 3,
+      "true": "washer",
+      "pred": "screw",
+      "confidence": 0.2833196222782135
+    },
+    {
+      "image": "val/steel-jig/board-04.png",
+      "source": "steel-jig",
+      "slot": 5,
+      "true": "nut",
+      "pred": "screw",
+      "confidence": 0.6933238506317139
+    },
+    {
+      "image": "val/steel-jig/board-06.png",
+      "source": "steel-jig",
+      "slot": 3,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.43888071179389954
+    },
+    {
+      "image": "val/steel-jig/board-07.png",
+      "source": "steel-jig",
+      "slot": 4,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.6968804001808167
+    },
+    {
+      "image": "val/steel-jig/board-07.png",
+      "source": "steel-jig",
+      "slot": 5,
+      "true": "nut",
+      "pred": "screw",
+      "confidence": 0.577370822429657
+    },
+    {
+      "image": "val/steel-jig/board-08.png",
+      "source": "steel-jig",
+      "slot": 5,
+      "true": "nut",
+      "pred": "washer",
+      "confidence": 0.6175372004508972
+    }
+  ],
+  "best_epoch": 19
+}
